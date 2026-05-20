@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Splash Screen : logo + nom de l'app, affiché 2 secondes au démarrage -->
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#1A1A2E">
+
+        <!-- Emoji animé comme logo (tu peux remplacer par une vraie image) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎌"
+            android:textSize="80sp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Nom de l'application -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📋MyAnimeList📝"
+            android:textColor="#27AE60"
+            android:textSize="40sp"
+            android:textStyle="bold"/>
+
+        <!-- Slogan -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ta collection d'animés, toujours avec toi😎"
+            android:textColor="#AAAAAA"
+            android:textSize="14sp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Barre de chargement -->
+        <ProgressBar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:indeterminateTint="#27AE60"/>
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

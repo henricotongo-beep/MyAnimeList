@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/ctxModifierStatut" android:title="✍Modifier le statut"/>
+    <item android:id="@+id/ctxModifierNote" android:title="✍Modifier la note"/>
+    <item android:id="@+id/ctxSupprimer" android:title="❌Supprimer de la collection"/>
+</menu>

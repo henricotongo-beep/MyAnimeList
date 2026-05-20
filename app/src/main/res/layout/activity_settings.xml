@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#1A1A2E">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbarSettings"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                android:background="#16213E"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⚙️ Paramètres"
+                    android:textColor="#27AE60"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- Nom d'utilisateur -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ton nom :"
+                    android:textColor="#FFFFFF"/>
+
+                <EditText
+                    android:id="@+id/editNomUtilisateur"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Entre ton prénom"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#888888"
+                    android:background="#16213E"
+                    android:padding="10dp"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Thématique -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ta thématique :"
+                    android:textColor="#FFFFFF"/>
+
+                <RadioGroup
+                    android:id="@+id/radioGroupThematique"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp">
+
+                    <RadioButton
+                        android:id="@+id/radioAnime"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🎌 Animés japonais"
+                        android:textColor="#FFFFFF"
+                        android:buttonTint="#27AE60"
+                        android:checked="true"/>
+
+                    <RadioButton
+                        android:id="@+id/radioManga"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="📚 Films d'animation"
+                        android:textColor="#FFFFFF"
+                        android:buttonTint="#27AE60"/>
+
+                    <RadioButton
+                        android:id="@+id/radioMixte"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🌟 Tout l'univers anime"
+                        android:textColor="#FFFFFF"
+                        android:buttonTint="#27AE60"/>
+                </RadioGroup>
+
+                <!-- Clé API TMDB -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Clé API TMDB :"
+                    android:textColor="#FFFFFF"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="(Obtiens-la sur themoviedb.org)"
+                    android:textColor="#AAAAAA"
+                    android:textSize="12sp"/>
+
+                <EditText
+                    android:id="@+id/editCleApi"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Colle ta clé API ici"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#888888"
+                    android:background="#16213E"
+                    android:padding="10dp"
+                    android:inputType="textPassword"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- Bouton Sauvegarder -->
+                <Button
+                    android:id="@+id/btnSauvegarder"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="💾 Sauvegarder"
+                    android:backgroundTint="#27AE60"
+                    android:textColor="#FFFFFF"/>
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

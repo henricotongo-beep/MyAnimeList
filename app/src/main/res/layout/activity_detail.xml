@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#1A1A2E">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Toolbar -->
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbarDetail"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                android:background="#16213E"/>
+
+            <!-- Affiche grande -->
+            <ImageView
+                android:id="@+id/imageGrandeAffiche"
+                android:layout_width="match_parent"
+                android:layout_height="250dp"
+                android:scaleType="centerCrop"/>
+
+            <!-- Infos TMDB -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/textTitreDetail"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#FFFFFF"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/textDateSortie"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textColor="#AAAAAA"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/textNoteTmdb"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textColor="#27AE60"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/textSynopsis"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:textColor="#CCCCCC"
+                    android:textSize="14sp" />
+
+                <!-- Séparateur -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="16dp"
+                    android:background="#27AE60" />
+
+                <!-- Section personnelle -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📝 Ma fiche personnelle"
+                    android:textColor="#27AE60"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <!-- Spinner pour le statut -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Statut :"
+                    android:textColor="#FFFFFF" />
+
+                <Spinner
+                    android:id="@+id/spinnerStatut"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:background="#16213E" />
+
+                <!-- RatingBar pour la note personnelle -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Ma note :"
+                    android:textColor="#FFFFFF" />
+
+                <RatingBar
+                    android:id="@+id/ratingPersonnelDetail"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:numStars="5"
+                    android:progressTint="#27AE60"
+                    android:stepSize="0.5" />
+
+                <!-- EditText pour l'avis -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Mon avis :"
+                    android:textColor="#FFFFFF" />
+
+                <EditText
+                    android:id="@+id/editAvis"
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:background="#16213E"
+                    android:gravity="top"
+                    android:hint="Écris ton avis ici..."
+                    android:inputType="textMultiLine"
+                    android:padding="8dp"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#888888" />
+
+                <!-- DatePicker pour la date de visionnage -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Date de visionnage :"
+                    android:textColor="#FFFFFF" />
+
+                <Button
+                    android:id="@+id/btnChoisirDate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="#16213E"
+                    android:text="Choisir une date"
+                    android:textColor="#27AE60" />
+
+                <TextView
+                    android:id="@+id/textDateChoisie"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Aucune date choisie"
+                    android:textColor="#AAAAAA" />
+
+                <!-- Checkbox pour marquer comme favori -->
+                <CheckBox
+                    android:id="@+id/checkFavori"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:buttonTint="#27AE60"
+                    android:text="⭐ Ajouter aux favoris"
+                    android:textColor="#FFFFFF" />
+
+                <!-- Switch pour recommander à des amis -->
+                <Switch
+                    android:id="@+id/switchRecommander"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Je recommande !"
+                    android:textColor="#FFFFFF"
+                    android:thumbTint="#27AE60" />
+
+                <!-- Bouton Ajouter à la collection -->
+                <Button
+                    android:id="@+id/btnAjouter"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:backgroundTint="#27AE60"
+                    android:text="🎌 Ajouter à ma collection📂"
+                    android:textColor="#FFFFFF" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
